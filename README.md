@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <em>Last updated: **November 30, 2026**
+  <em>Last updated: **December 01, 2026**
 </p>
 
 ---
